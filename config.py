@@ -1,0 +1,2 @@
+TOKEN = "8302580286:AAHgl7wlxIUcc0x8EhizIljx9sAa_TZjDbk"
+ADMIN_ID = 7178100439  # твой Telegram ID
